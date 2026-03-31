@@ -1,0 +1,8 @@
+{
+  "requirements": {
+    "length": 10.0,
+    "width": 5.0,
+    "height": 2.0,
+    "density": 0.8
+  }
+}
